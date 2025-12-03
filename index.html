@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pratham Yadav – CS 100 Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+            background: #050b25;
+        }
+
+        .shell {
+            max-width: 1200px;
+            margin: 32px auto;
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 32px 40px 48px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 24px;
+        }
+
+        .site-title {
+            font-size: 24px;
+            font-weight: 700;
+            color: #0056d6;
+        }
+
+        nav a {
+            margin-left: 24px;
+            text-decoration: none;
+            color: #444;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #0056d6;
+        }
+
+        .hero {
+            display: flex;
+            gap: 32px;
+            align-items: stretch;
+            margin-bottom: 40px;
+        }
+
+        .hero-image {
+            flex: 0 0 65%;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .hero img {
+            width: 100%;
+            height: 500px;
+            border-radius: 24px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .hero-subtitle {
+            color: #0056d6;
+            font-weight: 600;
+            border-left: 4px solid #0056d6;
+            padding-left: 8px;
+            margin-bottom: 12px;
+        }
+
+        h2 {
+            margin-top: 40px;
+            border-left: 4px solid #0056d6;
+            padding-left: 8px;
+            color: #0056d6;
+        }
+
+        h3 {
+            margin-top: 24px;
+            margin-bottom: 8px;
+        }
+
+        p {
+            line-height: 1.6;
+            color: #222;
+        }
+
+        ul {
+            line-height: 1.6;
+        }
+
+        a {
+            color: #0056d6;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+
+        .card-row {
+            display: flex;
+            gap: 16px;
+            margin: 24px 0 32px;
+            overflow-x: auto;
+        }
+
+        .card {
+            flex: 1;
+            min-width: 160px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 160px;
+            border-radius: 18px;
+            object-fit: cover;
+            box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+        }
+
+        .cs100-gallery {
+            display: flex;
+            gap: 16px;
+            margin-top: 16px;
+            overflow-x: auto;
+        }
+
+        .cs100-gallery img {
+            width: 100%;
+            height: 160px;
+            border-radius: 18px;
+            object-fit: cover;
+            box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+        }
+
+        @media (max-width: 768px) {
+            .shell {
+                margin: 16px;
+                padding: 24px 20px 32px;
+            }
+
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 8px;
+            }
+
+            nav a {
+                margin-left: 0;
+                margin-right: 16px;
+            }
+
+            .hero {
+                flex-direction: column;
+            }
+
+            .hero-image {
+                flex: 0 0 auto;
+            }
+
+            .hero img {
+                width: 100%;
+                height: auto;
+                max-height: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="shell">
+        <header>
+            <div class="site-title">Pratham Yadav</div>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#resume">Resume</a>
+                <a href="#interests">Interests</a>
+                <a href="#cs100">CS 100</a>
+            </nav>
+        </header>
+
+        <section id="about" class="hero">
+            <div class="hero-image">
+                <img src="hero-guitar.jpg" alt="Pratham playing guitar on stage">
+            </div>
+            <div class="hero-text">
+                <div class="hero-subtitle">Computer Science Major</div>
+                <p>
+                    Hi, my name is Pratham. I am a freshman at George Mason University pursuing a degree in computer science,
+                    and I spend a lot of time balancing classes, homework, and learning new concepts in coding and technology.
+                    When I am not studying, I like to relax and recharge by doing the things I enjoy most. I love playing
+                    basketball with my friends, going to the gym to stay active, and playing video games to unwind. Music is
+                    also a big part of my life, and I really enjoy playing my guitar and pushing myself to learn new songs and
+                    improve a little bit every day.
+                </p>
+                <p>
+                    Another important part of who I am is my love for traveling; I have visited France, Italy, and India, and
+                    each place has given me new experiences and helped me see different cultures and ways of life. My dog Pluto,
+                    a small shih tzu who always makes me smile, is like my little best friend, and spending time with him is one
+                    of the best parts of my day. Overall, I try to keep growing as a person by learning new things, staying
+                    active, and appreciating the people and experiences around me.
+                </p>
+            </div>
+        </section>
+
+        <!-- Resume -->
+        <section id="resume">
+            <h2>My Resume</h2>
+            <p>
+                You can view my resume here:
+                <a href="Resume.pdf" target="_blank">View my resume (PDF)</a>
+            </p>
+        </section>
+
+        <!-- Interests + picture row -->
+        <section id="interests">
+            <h2>My Interests</h2>
+            <p>
+                Outside of classes, I spend a lot of time on things I enjoy. These hobbies help me relax,
+                stay active, and keep learning new skills in different areas of my life.
+            </p>
+            <ul>
+                <li>Gaming</li>
+                <li>Going to the gym</li>
+                <li>Coding</li>
+                <li>Playing guitar</li>
+                <li>Basketball</li>
+            </ul>
+
+            <h3>Some of my favorite activities</h3>
+            <div class="card-row">
+                <div class="card">
+                    <img src="1*-1D7YmRD8R0tprwZCsxjow.jpg" alt="Working out at the gym">
+                </div>
+                <div class="card">
+                    <img src="gaming.jpg" alt="Playing video games">
+                </div>
+                <div class="card">
+                    <img src="coding.jpeg" alt="Writing code on a computer">
+                </div>
+                <div class="card">
+                    <img src="gutair.jpeg" alt="Playing guitar">
+                </div>
+                <div class="card">
+                    <img src="basketball.jpeg" alt="Basketball">
+                </div>
+            </div>
+        </section>
+
+        <section id="websites">
+            <h2>Websites I Use</h2>
+            <ul>
+                <li><a href="https://www.goldsgym.com/" target="_blank">Gold's Gym</a></li>
+                <li><a href="https://www.playstation.com/" target="_blank">PlayStation</a></li>
+                <li><a href="https://leetcode.com/" target="_blank">LeetCode</a></li>
+            </ul>
+        </section>
+
+        <section id="cs100">
+            <h2>Lessons Learned in CS 100</h2>
+            <p>
+                In CS 100 I was introduced to the basics of computer science and how computers actually solve problems,
+                which helped me understand what is happening behind the scenes when we run programs or use different types
+                of software. I learned how to think more logically by breaking problems into smaller, clear steps using
+                algorithms and pseudocode, and this made it easier to approach assignments in a more organized way.
+            </p>
+            <p>
+                The class also gave me practice with simple programming concepts and showed me how code, data, and hardware
+                all connect to each other. Another important lesson from CS 100 was how to use new tools and programs on my own,
+                including reading instructions carefully, fixing errors, and not getting discouraged when something did not work
+                the first time.
+            </p>
+            <p>
+                These experiences taught me to be more patient and independent as a learner, which I know will help me in future
+                computer science courses and in my career. Overall, CS 100 gave me a solid starting point and helped confirm that
+                I really want to keep going in computer science.
+            </p>
+
+            <h3>CS 100 in Pictures</h3>
+            <div class="cs100-gallery">
+                <div class="card">
+                    <img src="cs1001.png" alt="Terminal or command line from CS100">
+                </div>
+                <div class="card">
+                    <img src="cs1002.jpeg" alt="Code editor screenshot from CS100">
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
+
